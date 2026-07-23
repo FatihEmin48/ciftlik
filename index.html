@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Çiftlik</title>
+<meta name="theme-color" content="#1f3a1a">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>🌾 Çiftlik</h1>
+      <div class="money">🪙 <span id="money">0</span></div>
+    </header>
+
+    <section>
+      <h2>🌱 Ekin Seç</h2>
+      <div id="crop-picker"></div>
+    </section>
+
+    <section id="farm-section">
+      <div class="farm-head">
+        <h2>🚜 Tarla</h2>
+        <div class="farm-actions">
+          <button id="plant-all" class="act">🌱 Hepsine Ek</button>
+          <button id="harvest-all" class="act">🧺 Hepsini Topla</button>
+        </div>
+      </div>
+      <div id="farm"></div>
+      <p class="hint">Boş tarlaya dokun → seçili ekini ek · olgun ürüne dokun → topla · 🚜 tarlaya dokun → yeni tarla aç.</p>
+    </section>
+
+    <section>
+      <h2>📊 İstatistik</h2>
+      <div id="stats"></div>
+    </section>
+
+    <footer>
+      <span id="save-status">💾 Otomatik kayıt açık</span>
+      <button id="reset-btn">Sıfırla</button>
+    </footer>
+  </div>
+
+  <div id="toast" class="hidden"></div>
+
+  <script src="js/format.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
